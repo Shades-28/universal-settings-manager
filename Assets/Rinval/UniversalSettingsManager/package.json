@@ -1,0 +1,27 @@
+{
+  "name": "com.rinval.universal-settings-manager",
+  "version": "1.0.0",
+  "displayName": "Universal Settings Manager",
+  "description": "Scene-aware settings system for Unity. Set values in the menu, gameplay scenes pick them up automatically. Cross-scene AudioMixer support, runtime read/write API, apply/revert with auto-revert, per-scene overrides. URP and New Input System.",
+  "unity": "2022.3",
+  "keywords": [
+    "settings",
+    "options",
+    "menu",
+    "graphics",
+    "audio",
+    "controls",
+    "accessibility",
+    "urp"
+  ],
+  "author": {
+    "name": "Rinval"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Sample scripts demonstrating the runtime API, scene bindings, and per-scene overrides.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}

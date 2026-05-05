@@ -1,0 +1,30 @@
+{
+    "name": "Rinval.USM.Editor",
+    "rootNamespace": "Rinval.USM",
+    "references": [
+        "Rinval.USM.Runtime",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "12.0.0",
+            "define": "USM_URP"
+        },
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.4.0",
+            "define": "USM_INPUTSYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}

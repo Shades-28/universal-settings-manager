@@ -1,0 +1,666 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ba01b9f15b57eb40be5a4cabb4a9799, type: 3}
+  m_Name: DefaultSettingsConfig
+  m_EditorClassIdentifier: 
+  saveKey: Rinval.USM
+  schemaVersion: 1
+  autoSave: 1
+  autoSaveDebounceSeconds: 0.5
+  autoInitialize: 1
+  displayChangeAutoRevertSeconds: 15
+  definitions:
+  - id: graphics.vsync
+    type: 0
+    category: 0
+    displayName: VSync
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.fpsCap
+    type: 4
+    category: 0
+    displayName: FPS Cap
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 2
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Uncapped
+    - 30
+    - 60
+    - 120
+    - 144
+    - 240
+    applyImmediately: 1
+  - id: graphics.qualityLevel
+    type: 4
+    category: 0
+    displayName: Quality
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 2
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Low
+    - Medium
+    - High
+    - Ultra
+    applyImmediately: 1
+  - id: graphics.fullscreen
+    type: 0
+    category: 0
+    displayName: Fullscreen
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.windowMode
+    type: 4
+    category: 0
+    displayName: Window Mode
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 1
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Exclusive Fullscreen
+    - Borderless Window
+    - Maximized Window
+    - Windowed
+    applyImmediately: 1
+  - id: graphics.resolutionWidth
+    type: 1
+    category: 0
+    displayName: Resolution Width
+    description: 
+    defaultValue:
+      type: 1
+      boolValue: 0
+      intValue: 1920
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 640
+    maxInt: 7680
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.resolutionHeight
+    type: 1
+    category: 0
+    displayName: Resolution Height
+    description: 
+    defaultValue:
+      type: 1
+      boolValue: 0
+      intValue: 1080
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 480
+    maxInt: 4320
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.refreshRate
+    type: 1
+    category: 0
+    displayName: Refresh Rate
+    description: 
+    defaultValue:
+      type: 1
+      boolValue: 0
+      intValue: 60
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 24
+    maxInt: 360
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.renderScale
+    type: 2
+    category: 0
+    displayName: Render Scale
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 1
+      stringValue: 
+    minFloat: 0.5
+    maxFloat: 2
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.gamma
+    type: 2
+    category: 0
+    displayName: Gamma
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: -1
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.shadows
+    type: 0
+    category: 0
+    displayName: Shadows
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.antiAliasing
+    type: 4
+    category: 0
+    displayName: Anti-Aliasing
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 1
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - None
+    - FXAA
+    - SMAA
+    - TAA
+    applyImmediately: 1
+  - id: graphics.textureQuality
+    type: 4
+    category: 0
+    displayName: Texture Quality
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Full
+    - Half
+    - Quarter
+    - Eighth
+    applyImmediately: 1
+  - id: graphics.bloom
+    type: 0
+    category: 0
+    displayName: Bloom
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.vignette
+    type: 0
+    category: 0
+    displayName: Vignette
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.depthOfField
+    type: 0
+    category: 0
+    displayName: Depth of Field
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.motionBlur
+    type: 0
+    category: 0
+    displayName: Motion Blur
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.ambientOcclusion
+    type: 0
+    category: 0
+    displayName: Ambient Occlusion
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: graphics.drawDistance
+    type: 2
+    category: 0
+    displayName: Draw Distance
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 1000
+      stringValue: 
+    minFloat: 50
+    maxFloat: 5000
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: audio.master
+    type: 2
+    category: 1
+    displayName: Master Volume
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 0.8
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: audio.music
+    type: 2
+    category: 1
+    displayName: Music Volume
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 0.7
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: audio.sfx
+    type: 2
+    category: 1
+    displayName: SFX Volume
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 0.9
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: audio.voice
+    type: 2
+    category: 1
+    displayName: Voice Volume
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 0.9
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: audio.masterMute
+    type: 0
+    category: 1
+    displayName: Mute Audio
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.mouseSensX
+    type: 2
+    category: 2
+    displayName: Mouse Sensitivity X
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 1
+      stringValue: 
+    minFloat: 0.1
+    maxFloat: 5
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.mouseSensY
+    type: 2
+    category: 2
+    displayName: Mouse Sensitivity Y
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 1
+      stringValue: 
+    minFloat: 0.1
+    maxFloat: 5
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.mouseInvertY
+    type: 0
+    category: 2
+    displayName: Invert Mouse Y
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.gamepadSens
+    type: 2
+    category: 2
+    displayName: Gamepad Sensitivity
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 1
+      stringValue: 
+    minFloat: 0.1
+    maxFloat: 5
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.gamepadInvertY
+    type: 0
+    category: 2
+    displayName: Invert Gamepad Y
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.vibration
+    type: 0
+    category: 2
+    displayName: Vibration
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 1
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: controls.vibrationIntensity
+    type: 2
+    category: 2
+    displayName: Vibration Intensity
+    description: 
+    defaultValue:
+      type: 2
+      boolValue: 0
+      intValue: 0
+      floatValue: 0.8
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: accessibility.colorblind
+    type: 4
+    category: 3
+    displayName: Colorblind Mode
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Off
+    - Protanopia
+    - Deuteranopia
+    - Tritanopia
+    applyImmediately: 1
+  - id: accessibility.subtitleSize
+    type: 4
+    category: 3
+    displayName: Subtitle Size
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 1
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Small
+    - Medium
+    - Large
+    - Extra Large
+    applyImmediately: 1
+  - id: accessibility.screenShake
+    type: 4
+    category: 3
+    displayName: Screen Shake
+    description: 
+    defaultValue:
+      type: 4
+      boolValue: 0
+      intValue: 2
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels:
+    - Off
+    - Reduced
+    - Full
+    applyImmediately: 1
+  - id: accessibility.highContrast
+    type: 0
+    category: 3
+    displayName: High Contrast UI
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1
+  - id: accessibility.tts
+    type: 0
+    category: 3
+    displayName: Text to Speech
+    description: 
+    defaultValue:
+      type: 0
+      boolValue: 0
+      intValue: 0
+      floatValue: 0
+      stringValue: 
+    minFloat: 0
+    maxFloat: 1
+    minInt: 0
+    maxInt: 100
+    optionLabels: []
+    applyImmediately: 1

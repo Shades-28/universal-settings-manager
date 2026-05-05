@@ -1,0 +1,32 @@
+{
+    "name": "Rinval.USM.Runtime",
+    "rootNamespace": "Rinval.USM",
+    "references": [
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "12.0.0",
+            "define": "USM_URP"
+        },
+        {
+            "name": "com.unity.render-pipelines.core",
+            "expression": "12.0.0",
+            "define": "USM_SRP_CORE"
+        },
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.4.0",
+            "define": "USM_INPUTSYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}
